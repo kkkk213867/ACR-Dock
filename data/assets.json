@@ -1,0 +1,12 @@
+{
+  "structures.tar.xz": {
+    "url": "https://github.com/kkkk213867/ACR-Dock/releases/download/v0.1.0/structures.tar.xz",
+    "sha256": "2646c7d790a88f6b70d72b4222ab5947bad62cd942a44c013287939074c3d2ec",
+    "bytes": 158626408
+  },
+  "comparator_and_references.tar.xz": {
+    "url": "https://github.com/kkkk213867/ACR-Dock/releases/download/v0.1.0/comparator_and_references.tar.xz",
+    "sha256": "fd6e827d7873cde1a8fed37319710db4308e1e50dfb6f897e04b27901fad796b",
+    "bytes": 49570612
+  }
+}

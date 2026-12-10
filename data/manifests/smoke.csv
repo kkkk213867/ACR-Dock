@@ -1,0 +1,4 @@
+case,certificate_passed,raw_sdf,archived_candidate_sdf,receptor_pdb
+example_00,True,data/examples/example_00/raw_sdf.sdf,data/examples/example_00/archived_candidate_sdf.sdf,data/examples/example_00/receptor_pdb.pdb
+example_01,True,data/examples/example_01/raw_sdf.sdf,data/examples/example_01/archived_candidate_sdf.sdf,data/examples/example_01/receptor_pdb.pdb
+example_02,True,data/examples/example_02/raw_sdf.sdf,data/examples/example_02/archived_candidate_sdf.sdf,data/examples/example_02/receptor_pdb.pdb

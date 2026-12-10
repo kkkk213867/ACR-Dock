@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.conda*/
+.env*
+outputs/
+checkpoints/
+data/structures/
+*.tar.gz
+*.tar.xz
+data/references/
+*.log
+*.partial
+.DS_Store
+Thumbs.db

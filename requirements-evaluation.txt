@@ -1,0 +1,6 @@
+-r requirements-analysis.txt
+rdkit==2024.9.6
+posebusters==0.6.5
+biopython==1.85
+networkx==3.4.2
+gemmi==0.7.1

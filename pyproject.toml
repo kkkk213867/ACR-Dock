@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acrdock"
+version = "0.1.0"
+description = "Selective physical repair and adoption of protein-ligand docking poses"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<3", "scipy>=1.14,<2"]
+
+[project.optional-dependencies]
+repair = ["torch>=2.6,<3", "rdkit==2024.9.6", "posebusters==0.6.5"]
+evaluation = ["rdkit==2024.9.6", "posebusters==0.6.5", "gemmi>=0.7,<0.8", "biopython==1.85", "networkx==3.4.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

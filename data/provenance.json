@@ -1,0 +1,76 @@
+{
+  "cohorts": [
+    {
+      "cohort": "t0",
+      "cases": 217,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "vina",
+      "cases": 183,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_agreement",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_confidence",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_repeat_0",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_repeat_1",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_repeat_2",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_repeat_3",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    },
+    {
+      "cohort": "rnp_repeat_4",
+      "cases": 152,
+      "numeric_values_preserved": true,
+      "input_kind": "frozen paired evaluation"
+    }
+  ],
+  "posex": {
+    "cases": 614,
+    "ctmp_outcomes": "shared ten-check evaluator",
+    "frozen_adoption_mask": "original twenty-check adoption run",
+    "official_outputs_available": 574,
+    "requested_denominator": 614
+  },
+  "rnp_repeats": {
+    "independent_complexes": 152,
+    "repeats": 5,
+    "rows": 760
+  },
+  "evaluation": {
+    "posebusters": "0.6.5",
+    "openstructure": "2.8.0"
+  },
+  "vine_labels": "Frozen benchmark labels imported with the Vina-selected inputs.",
+  "modifications": "Removed execution paths, job metadata, internal cohort labels and non-scientific identifiers; scientific values retained."
+}

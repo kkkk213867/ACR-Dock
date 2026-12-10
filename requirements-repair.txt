@@ -1,0 +1,4 @@
+-r requirements-analysis.txt
+torch==2.6.0
+rdkit==2024.9.6
+posebusters==0.6.5
