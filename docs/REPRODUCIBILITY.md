@@ -22,7 +22,14 @@ The sample commands in the README score archived candidates. To score newly gene
 
 The optional frozen inputs are the exact starting conditions of this study; rerunning an upstream generator can change the experiment. Scripts in `scripts/upstream/` preserve the topology-only reconstruction, feature extraction and selector implementation, and the adapter for official PoseX relaxation. Install `requirements-upstream.txt` for the feature/selector dependencies. Dataset roots are supplied by `ACR_RNP_ROOT`, `ACR_PREDICTION_ROOT` and `ACR_REFERENCE_ROOT`; OST is supplied by `ACR_OST` and `OST_COMPOUNDS_CHEMLIB`. These scripts expose command-line help and require upstream archives from their documented public sources.
 
-The PoseX adapter imports the official relaxation wrapper and its dataset utilities from a separately installed PoseX checkout. Use its `--official-wrapper` argument and set `PYTHONPATH` to that checkout. No third-party source history or pretrained weights are copied into this repository. `--workers 1 --platform CPU:1` is the initial single-task configuration. The frozen relaxation used maximum iterations 0, leaving convergence handling to the official implementation. Archived results retain 40 unavailable outputs in the requested denominator.
+The PoseX adapter uses the included `scripts/upstream/posex_relaxation_wrapper.py`, which calls the official numerical relaxation and dataset utilities from a separately installed PoseX checkout. Set `PYTHONPATH` to that checkout and install its official environment. No third-party source history or pretrained weights are copied into this repository. `--workers 1 --platform CPU:1` is the initial single-task configuration. The frozen relaxation used maximum iterations 0, leaving convergence handling to the official implementation. Archived results retain 40 unavailable outputs in the requested denominator.
+
+The portable input table is `data/manifests/posex_relaxation_inputs.csv`. After downloading the structure assets, prepare the authoritative CIFs and run one comparator case with:
+
+```bash
+python scripts/upstream/download_posex_cif.py --manifest data/manifests/posex_relaxation_inputs.csv --outdir outputs/posex_cifs --summary outputs/posex_cifs/summary.json --workers 1
+python scripts/upstream/run_posex_official_transactional.py --input-manifest data/manifests/posex_relaxation_inputs.csv --official-wrapper scripts/upstream/posex_relaxation_wrapper.py --cif-dir outputs/posex_cifs --outdir outputs/posex_relaxation --checkpoint-dir outputs/posex_checkpoints --output-generation-table outputs/posex_generation.csv --output-metrics outputs/posex_metrics.csv --expected-count 614 --workers 1 --platform CPU:1 --max-iteration 0 --limit 1
+```
 
 ## Verification scope
 

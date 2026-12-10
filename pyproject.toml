@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "acrdock"
-version = "0.1.0"
+version = "0.1.1"
 description = "Selective physical repair and adoption of protein-ligand docking poses"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<3", "scipy>=1.14,<2"]
